@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "openapply": { "type": "http", "url": "https://app.openapplyagent.xyz/api/mcp" }
+  }
+}
