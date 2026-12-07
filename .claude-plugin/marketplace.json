@@ -7,7 +7,7 @@
     {
       "name": "openapply",
       "description": "Apply to jobs you'd actually get: OpenApply finds jobs that fit you, tailors your résumé from your real profile, fills the application and sends it when you say yes.",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": { "name": "OpenApply", "url": "https://openapplyagent.xyz" },
       "source": "./plugins/openapply",
       "category": "productivity",

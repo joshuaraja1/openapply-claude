@@ -5,7 +5,7 @@ Apply to jobs you'd actually get, from Claude. OpenApply finds jobs that fit you
 This plugin adds two things to Claude Code:
 
 - **The OpenApply MCP connector** (`https://app.openapplyagent.xyz/api/mcp`): search jobs, score them, save applications, fill and send forms, check replies.
-- **The OpenApply skill**: how Claude should use it. Profile first, facts only, nothing sent without your yes.
+- **Six OpenApply skills**: find-jobs, tailor-resume, cover-letter, apply, check-replies, and job-hunt, which runs the whole thing in order. Facts only, nothing sent without your yes.
 
 ## Install
 
@@ -16,7 +16,7 @@ In Claude Code:
 /plugin install openapply@openapply
 ```
 
-The first time Claude uses OpenApply, it asks you to sign in. New here? Start free at [openapplyagent.xyz](https://openapplyagent.xyz) and upload your résumé.
+The first time Claude uses OpenApply, it asks you to sign in. New here? Continuing with Google makes your account, and Claude asks for your résumé in the chat.
 
 ## Plans
 
