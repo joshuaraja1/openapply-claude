@@ -11,7 +11,7 @@ Works with only the OpenApply connector. One job: get a saved Draft to the emplo
 
 1. There must be a Draft. If there isn't one for this job, write the résumé and letter first and save them with `save_application`, then show the pack.
 2. If the answer says work authorization or the start date is missing, ask the user now, briefly, and save with `set_application_answers` (read `get_application_answers` first; it replaces what it changes).
-3. `plan_application` reads the employer's form (Greenhouse, Lever and Ashby) and answers what it can.
+3. `plan_application` reads the employer's form and answers what it can. On Overnight and up that's any job site (Workday, iCIMS, Dice, company careers pages); on other plans Greenhouse, Lever, Ashby and Paylocity.
 4. Answer the questions it leaves for you with `answer_form_questions`, truthfully and only from the profile and saved answers. Choices must be the option labels exactly as offered.
 5. Anything listed for the user (consents, judgment calls, things not in the profile): ask them in one message, all at once.
 6. `check_application`: if any claim is marked to check, fix it or ask the user. It can't be sent until those are cleared.
@@ -21,7 +21,8 @@ Works with only the OpenApply connector. One job: get a saved Draft to the emplo
 ## When it can't be sent from here
 
 - **Monthly allowance used up**: say when the next one frees up and that packs are in Settings → Billing on the website. Don't retry.
-- **A sign-in, a code or a CAPTCHA**, or a form OpenApply can't fill (Workday, LinkedIn Easy Apply, company sites): send the user to the Needs you page (app.openapplyagent.xyz/needs-you). "Finish here" lets them finish it in a browser OpenApply runs; "Apply yourself" gives them every answer ready to paste. Don't claim you sent it.
+- **A job on another site, on a plan without any-site applying**: the answer names the plan that sends it (Overnight) and the link to switch. Tell the user that plainly, in one line, and offer the other choice: apply on the site with the tailored PDFs. Never just say "OpenApply can't send this".
+- **A site that wants a sign-in (Workday, Dice), a code or a CAPTCHA**: give the user the application's Finish here link from the answer. OpenApply opens the form there, already filled in; they sign in or do the check, and press Submit. Don't claim you sent it.
 
 ## Autopilot
 
