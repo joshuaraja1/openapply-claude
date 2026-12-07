@@ -27,7 +27,7 @@ Each line is one short sentence from the user. Call `get_started` first in every
 
 1. **"Here's my résumé."** Read it into its parts yourself, every fact from the résumé only, and call `save_resume` with its whole text and your reading. If they can't attach or paste it, `get_upload_link` gives a one-time link. Then say in one line what you'll look for, from the résumé ("I'll look for junior data analyst roles in New York, OK?"). After their yes or correction, save it with `set_profile_levels` and `set_job_focus`.
    - If your app already remembers things about the user, `save_profile_facts` shows them a list first and saves only what they confirm.
-2. **Find.** `search_jobs`, score the best few against the profile with `save_job_scores`, and show the top three with why each fits. Offer to apply to them.
+2. **Find.** `search_jobs`, score the best few against the profile with `save_job_scores`, and show the top three in the order it returns (best fit first, numbered 1 to 3) with why each fits. Offer to apply to them.
 3. **"Apply to the first one."** `get_posting`, then write the tailored résumé (reword and reorder, keep all the content) and a cover letter of one page at most, and `save_application`. Show the pack in full: both documents and the view and PDF links.
 4. **"Change the second bullet."** `update_application` with that one part; show the pack again.
 5. **"Send it."** Ask anything the form still needs (work authorization, start date), `plan_application`, answer what it leaves for you with `answer_form_questions`, `check_application`, ask for the yes naming the company and role, then `submit_application`. Say it was sent and how many applications are left. A sign-in, code or CAPTCHA is finished by the user on the Needs you page.
